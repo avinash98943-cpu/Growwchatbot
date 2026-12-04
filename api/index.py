@@ -20,7 +20,7 @@ class _PathFix:
     async def __call__(self, scope, receive, send):
         if scope["type"] in ("http", "websocket"):
             path = scope.get("path", "/")
-            if path == "/__scope":
+            if b"__scope=1" in scope.get("query_string", b""):
                 import json
 
                 body = json.dumps(
