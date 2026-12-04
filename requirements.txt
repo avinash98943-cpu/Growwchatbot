@@ -1,0 +1,9 @@
+# Runtime dependencies (Vercel + local serving). Kept tiny on purpose: query embedding runs in
+# numpy (pipeline/embedder.py::NumpyEmbedder) and vectors are brute-forced with numpy.
+# To rebuild the corpus / index locally, install requirements-pipeline.txt instead.
+fastapi>=0.115
+pydantic>=2.7
+numpy>=1.26
+tokenizers>=0.20
+python-dotenv>=1.0
+groq>=0.11

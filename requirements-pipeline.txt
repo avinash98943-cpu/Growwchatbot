@@ -1,0 +1,12 @@
+# Full local pipeline (scrape -> chunk -> embed). Superset of requirements.txt.
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.2
+chromadb>=1.0
+transformers>=4.44
+torch>=2.4
+python-dotenv>=1.0
+groq>=0.11

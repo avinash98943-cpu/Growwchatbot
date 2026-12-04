@@ -1,0 +1,32 @@
+{
+  "https://groww.in/mutual-funds/amc/hdfc-mutual-funds": {
+    "fetched_at": "2026-11-29",
+    "bytes": 252361,
+    "message": "HTTP 200, 252,361 bytes",
+    "path": "hdfc-amc.html"
+  },
+  "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth": {
+    "fetched_at": "2026-11-29",
+    "bytes": 462940,
+    "message": "HTTP 200, 462,940 bytes",
+    "path": "hdfc-large-cap.html"
+  },
+  "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth": {
+    "fetched_at": "2026-11-29",
+    "bytes": 508537,
+    "message": "HTTP 200, 508,537 bytes",
+    "path": "hdfc-flexi-cap.html"
+  },
+  "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth": {
+    "fetched_at": "2026-11-29",
+    "bytes": 462080,
+    "message": "HTTP 200, 462,080 bytes",
+    "path": "hdfc-elss.html"
+  },
+  "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth": {
+    "fetched_at": "2026-11-29",
+    "bytes": 500079,
+    "message": "HTTP 200, 500,079 bytes",
+    "path": "hdfc-mid-cap.html"
+  }
+}

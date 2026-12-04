@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Groww · Mutual Fund Facts</title>
+<meta name="description" content="Facts-only answers about HDFC Mutual Fund schemes, sourced from official Groww pages." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="/" aria-label="Groww Mutual Fund Facts">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M5 15.5 10 10l3.2 3.2L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M14.5 7H19v4.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <span class="wordmark">groww</span>
+      <span class="brand-divider" aria-hidden="true"></span>
+      <span class="product">Mutual Fund Facts</span>
+    </a>
+
+    <div class="topbar-actions">
+      <span class="corpus-pill" id="corpusPill">
+        <span class="dot" aria-hidden="true"></span>
+        <span id="corpusText">HDFC Mutual Fund</span>
+      </span>
+      <button class="ghost-btn" id="howBtn" type="button">How it works</button>
+    </div>
+  </div>
+</header>
+
+<main class="transcript" id="transcript" role="log" aria-live="polite" aria-label="Conversation">
+  <section class="welcome" id="welcome">
+    <p class="eyebrow">HDFC MUTUAL FUND · OFFICIAL PAGES</p>
+    <h1>Ask about HDFC Mutual&nbsp;Fund schemes.</h1>
+    <p class="lede">
+      Expense ratio, exit load, minimum SIP, ELSS lock-in, riskometer, benchmark, or how to
+      download a statement — answered from Groww's official pages, with the source attached.
+    </p>
+
+    <div class="chips" id="chips">
+      <button class="chip" type="button" data-question="Expense ratio of HDFC Flexi Cap?">
+        <span class="chip-q">Expense ratio of HDFC Flexi Cap?</span>
+        <span class="chip-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </button>
+      <button class="chip" type="button" data-question="ELSS lock-in period?">
+        <span class="chip-q">ELSS lock-in period?</span>
+        <span class="chip-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </button>
+      <button class="chip" type="button" data-question="Minimum SIP for HDFC Mid Cap Fund?">
+        <span class="chip-q">Minimum SIP for HDFC Mid Cap Fund?</span>
+        <span class="chip-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </button>
+    </div>
+
+    <p class="welcome-note">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 5 6v5.5c0 4.3 2.9 8.3 7 9.5 4.1-1.2 7-5.2 7-9.5V6l-7-3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Facts-only. No investment advice.
+    </p>
+  </section>
+
+  <div class="messages" id="messages"></div>
+</main>
+
+<div class="composer-wrap">
+  <form class="composer" id="composer" autocomplete="off">
+    <label class="sr-only" for="input">Ask a factual question about an HDFC Mutual Fund scheme</label>
+    <textarea id="input" name="message" rows="1" maxlength="500"
+      placeholder="Ask a factual question — e.g. exit load for HDFC ELSS…"
+      aria-describedby="composerNote"></textarea>
+    <button class="send" id="send" type="submit" aria-label="Send question">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </form>
+  <p class="disclaimer" id="composerNote">
+    <span class="lock" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none"><rect x="5" y="10" width="14" height="10" rx="2.5" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 10V7.5a3.5 3.5 0 0 1 7 0V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </span>
+    <strong>Facts-only. No investment advice.</strong>
+    <span class="sep" aria-hidden="true">·</span>
+    Answers cite official Groww pages. Never share PAN, Aadhaar, OTPs or account details.
+  </p>
+</div>
+
+<dialog class="how" id="howDialog" aria-labelledby="howTitle">
+  <div class="how-head">
+    <div>
+      <h2 id="howTitle">How this answer is built</h2>
+      <p>Five explicit RAG stages, each with its own artifact you can inspect.</p>
+    </div>
+    <button class="icon-btn" id="howClose" type="button" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <ol class="stages" id="stages"></ol>
+  <div class="how-foot">
+    <span class="badge" id="modeBadge">checking…</span>
+    <span>Corpus locked to 5 groww.in pages · no third-party sources · no return calculations</span>
+  </div>
+</dialog>
+
+<script src="/static/app.js" defer></script>
+</body>
+</html>

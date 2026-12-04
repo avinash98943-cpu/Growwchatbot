@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Vector store is a build artifact — keep only the skeleton directory.
+chroma_db/*
+!chroma_db/.gitkeep
+
+data/processed/_dump_*.txt
+scripts/_*.py
+
+.vercel/
